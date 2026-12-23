@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Madhorse Gameplay",
+  "Description": "C++ melee combat, enemy AI and combat HUD for Unreal Engine.",
+  "Category": "Gameplay",
+  "CreatedBy": "Filippo Franchini",
+  "CreatedByURL": "https://filippo-franchini-portfolio.pages.dev/",
+  "DocsURL": "https://github.com/filowallbaby/Unreal-Engine-Showcase-Systems/blob/main/Docs/BLUEPRINT_INTEGRATION.md",
+  "EngineVersion": "5.7.0",
+  "CanContainContent": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "MadhorseGameplay",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
